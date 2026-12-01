@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Thanh toán - VKBStudio</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+
+  <!-- CSS riêng -->
+  <link rel="stylesheet" href="../css/anime-store.css">
+  
+</head>
+
+<body>
+
+  <main class="checkout-page">
+
+    <section class="checkout-container">
+
+      <!-- LEFT CONTENT -->
+      <div class="checkout-left">
+
+        <a href="../html/homepage.html" class="logo">
+          VKBStudio
+        </a>
+
+        <span class="checkout-badge">
+          Checkout
+        </span>
+
+        <h1>
+          Hoàn tất đơn hàng
+        </h1>
+
+        <p>
+          Điền thông tin nhận hàng để VKBStudio chuẩn bị và giao mô hình Gundam đến bạn.
+        </p>
+
+        <div class="checkout-features">
+
+          <div>
+            <i class="fa-solid fa-truck-fast"></i>
+            <span>Giao hàng nhanh</span>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-box"></i>
+            <span>Đóng gói cẩn thận</span>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Thanh toán an toàn</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- FORM CARD -->
+      <div class="checkout-card">
+
+        <div class="card-heading">
+
+          <span>
+            Order Information
+          </span>
+
+          <h2>
+            Thông tin thanh toán
+          </h2>
+
+          <p>
+            Vui lòng kiểm tra kỹ thông tin trước khi đặt hàng.
+          </p>
+
+        </div>
+
+        <form id="checkoutForm">
+
+          <div class="input-group">
+
+            <label for="name">
+              Họ tên
+            </label>
+
+            <div class="input-box">
+              <i class="fa-solid fa-user"></i>
+
+              <input
+                type="text"
+                id="name"
+                placeholder="Nhập họ tên"
+                required
+              >
+            </div>
+
+          </div>
+
+          <div class="input-group">
+
+            <label for="phone">
+              Số điện thoại
+            </label>
+
+            <div class="input-box">
+              <i class="fa-solid fa-phone"></i>
+
+              <input
+                type="text"
+                id="phone"
+                placeholder="Nhập số điện thoại"
+                required
+              >
+            </div>
+
+          </div>
+
+          <div class="input-group">
+
+            <label for="address">
+              Địa chỉ nhận hàng
+            </label>
+
+            <div class="input-box">
+              <i class="fa-solid fa-location-dot"></i>
+
+              <input
+                type="text"
+                id="address"
+                placeholder="Nhập địa chỉ"
+                required
+              >
+            </div>
+
+          </div>
+
+          <div class="input-group">
+
+            <label for="payment">
+              Phương thức thanh toán
+            </label>
+
+            <div class="input-box select-box">
+              <i class="fa-solid fa-credit-card"></i>
+
+              <select id="payment">
+                <option value="COD">
+                  COD - Thanh toán khi nhận hàng
+                </option>
+
+                <option value="BANK">
+                  Chuyển khoản ngân hàng
+                </option>
+              </select>
+            </div>
+
+          </div>
+
+          <button type="submit" class="checkout-btn">
+            <i class="fa-solid fa-check"></i>
+            Đặt hàng
+          </button>
+
+        </form>
+
+        <div id="bankPaymentBox" class="bank-payment-box" hidden>
+          <div class="bank-payment-header">
+            <i class="fa-solid fa-qrcode"></i>
+            <div>
+              <span>Bank Transfer</span>
+              <h3>Quét QR để thanh toán</h3>
+            </div>
+          </div>
+
+          <img id="bankQrImage" src="" alt="Mã QR thanh toán ngân hàng">
+
+          <div class="bank-payment-info">
+            <p>
+              <strong>Ngân hàng:</strong>
+              <span id="bankName">VCB</span>
+            </p>
+
+            <p>
+              <strong>Số tài khoản:</strong>
+              <span id="bankAccount">0123456789</span>
+            </p>
+
+            <p>
+              <strong>Chủ tài khoản:</strong>
+              <span id="bankOwner">VKBSTUDIO</span>
+            </p>
+
+            <p>
+              <strong>Số tiền:</strong>
+              <span id="bankAmount">0đ</span>
+            </p>
+
+            <p>
+              <strong>Nội dung:</strong>
+              <span id="bankContent">DH</span>
+            </p>
+          </div>
+
+          <a href="../html/homepage.html" class="back-cart">
+            Về trang chủ
+          </a>
+        </div>
+
+        <a href="../html/cart.html" class="back-cart">
+          <i class="fa-solid fa-arrow-left"></i>
+          Quay lại giỏ hàng
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="../js/checkout.js"></script>
+
+</body>
+
+</html>

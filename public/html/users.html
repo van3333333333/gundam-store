@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Qu&#7843;n l&#253; ng&#432;&#7901;i d&#249;ng - VKBStudio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+
+  <link rel="stylesheet" href="../css/anime-store.css">
+</head>
+
+<body>
+
+  <main class="users-page">
+
+    <section class="admin-header">
+
+      <a href="../html/admin.html" class="logo">
+        VKBStudio Admin
+      </a>
+
+      <div class="header-title">
+
+        <span>
+          User Management
+        </span>
+
+        <h1>
+          Qu&#7843;n l&#253; ng&#432;&#7901;i d&#249;ng
+        </h1>
+
+        <p>
+          T&#236;m ki&#7871;m, ki&#7875;m tra th&#244;ng tin t&#224;i kho&#7843;n v&#224; qu&#7843;n l&#253; ng&#432;&#7901;i d&#249;ng trong h&#7879; th&#7889;ng VKBStudio.
+        </p>
+
+      </div>
+
+      <a href="../html/admin.html" class="back-btn">
+        <i class="fa-solid fa-arrow-left"></i>
+        Dashboard
+      </a>
+
+    </section>
+
+    <section class="search-section">
+
+      <div>
+        <h2>
+          T&#236;m ki&#7871;m t&#224;i kho&#7843;n
+        </h2>
+
+        <p>
+          Nh&#7853;p username, email, vai tr&#242; ho&#7863;c m&#227; user &#273;&#7875; t&#236;m nhanh h&#417;n.
+        </p>
+      </div>
+
+      <div class="search-box">
+
+        <input
+          type="text"
+          id="searchUser"
+          placeholder="Username, email, role, m&#227; user..."
+        >
+
+        <button onclick="searchUser()">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          T&#236;m ki&#7871;m
+        </button>
+
+      </div>
+
+    </section>
+
+    <section class="users-section">
+
+      <div class="section-header">
+
+        <div>
+          <h2>
+            Danh s&#225;ch ng&#432;&#7901;i d&#249;ng
+          </h2>
+
+          <p>
+            C&#225;c t&#224;i kho&#7843;n ng&#432;&#7901;i d&#249;ng s&#7869; &#273;&#432;&#7907;c hi&#7875;n th&#7883; t&#7841;i &#273;&#226;y.
+          </p>
+        </div>
+
+      </div>
+
+      <div id="users-container" class="users-container">
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="../js/users.js"></script>
+
+</body>
+
+</html>

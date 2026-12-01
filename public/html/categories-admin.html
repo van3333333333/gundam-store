@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Quản lý danh mục - VKBStudio</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+
+  <!-- CSS riêng -->
+  <link
+    rel="stylesheet"
+    href="../css/anime-store.css"
+  >
+
+  
+
+</head>
+
+<body>
+
+  <main class="categories-admin-page">
+
+    <!-- ================= TOP BAR ================= -->
+    <section class="top-bar">
+
+      <a
+        href="../html/staff.html"
+        class="back-btn"
+      >
+        <i class="fa-solid fa-arrow-left"></i>
+        Dashboard
+      </a>
+
+      <div class="top-title">
+
+        <span>
+          VKBStudio Staff Panel
+        </span>
+
+        <h1>
+          Quản lý danh mục sản phẩm
+        </h1>
+
+        <p>
+          Thêm, sửa, xóa và tìm kiếm các danh mục sản phẩm như SD, HG, MG, PG.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- ================= FORM ================= -->
+    <section class="form-section">
+
+      <div class="section-header">
+
+        <div>
+          <h2>
+            Thêm danh mục
+          </h2>
+
+          <p>
+            Nhập tên danh mục mới để hiển thị trên hệ thống.
+          </p>
+        </div>
+
+        <span class="section-label">
+          <i class="fa-solid fa-layer-group"></i>
+          Category
+        </span>
+
+      </div>
+
+      <form
+        id="categoryForm"
+        class="category-form"
+      >
+
+        <div class="input-group">
+
+          <label for="categoryName">
+            Tên danh mục
+          </label>
+
+          <div class="input-box">
+            <i class="fa-solid fa-tag"></i>
+
+            <input
+              type="text"
+              id="categoryName"
+              placeholder="Nhập tên danh mục, ví dụ: HG, MG, RG..."
+              required
+            >
+          </div>
+
+        </div>
+
+        <button
+          type="submit"
+          id="categoryBtn"
+          class="submit-btn"
+        >
+          <i class="fa-solid fa-plus"></i>
+          Thêm danh mục
+        </button>
+
+      </form>
+
+    </section>
+
+    <!-- ================= SEARCH ================= -->
+    <section class="search-section">
+
+      <div class="section-header">
+
+        <div>
+          <h2>
+            Danh sách danh mục
+          </h2>
+
+          <p>
+            Tìm kiếm và quản lý các danh mục đang có trong cửa hàng.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="search-box">
+
+        <div class="search-input-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+
+          <input
+            type="text"
+            id="searchCategory"
+            placeholder="Tìm kiếm danh mục..."
+          >
+        </div>
+
+        <button
+          onclick="searchCategories()"
+          class="search-btn"
+        >
+          <i class="fa-solid fa-search"></i>
+          Tìm kiếm
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- ================= CATEGORY LIST ================= -->
+    <section class="category-list-section">
+
+      <div
+        id="categoryList"
+        class="category-list"
+      >
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="../js/categories-admin.js"></script>
+
+</body>
+
+</html>

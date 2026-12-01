@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>VKBStudio - Gundam Store</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/anime-store.css">
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+  
+</head>
+
+<body class="home-page">
+
+  <!-- ================= HEADER ================= -->
+  <header class="header home-header">
+
+    <a href="../html/homepage.html" class="logo">
+      VKBStudio
+    </a>
+
+    <nav class="navbar">
+
+      <a href="../html/homepage.html" class="active">
+        Trang chủ
+      </a>
+
+      <div class="nav-dropdown">
+
+        <button class="dropdown-btn">
+          Grade
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+        <div class="dropdown-menu" data-category-menu>
+          <a href="../html/category.html?name=all">Tất cả</a>
+          <a href="../html/category.html?name=SD">SD</a>
+          <a href="../html/category.html?name=HG">HG</a>
+          <a href="../html/category.html?name=MG">MG</a>
+          <a href="../html/category.html?name=PG">PG</a>
+        </div>
+
+      </div>
+
+      <a href="#new-products">
+        Sản phẩm mới
+      </a>
+
+      <a href="../html/about.html">
+        Liên hệ
+      </a>
+
+    </nav>
+
+    <div class="header-right">
+
+      <div class="search-box">
+
+    <input
+        type="text"
+        id="search-input"
+        placeholder="Tìm kiếm sản phẩm..."
+        autocomplete="off"
+    >
+        <i
+    class="fa-solid fa-magnifying-glass"
+    id="search-btn"
+    ></i>
+    <div id="search-result-box"></div>
+
+    </div>
+
+      <div id="user-area">
+        <a href="../html/login.html" class="login-link" id="login-link">
+          <i class="fa-solid fa-user"></i>
+          Login
+        </a>
+      </div>
+
+      <a href="../html/cart.html" class="cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </a>
+
+    </div>
+
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="home-hero">
+
+    <div class="hero-bg-glow"></div>
+
+    <div class="home-hero-content">
+
+      <span class="hero-label">
+        <i class="fa-solid fa-star"></i>
+        Gunpla Collection 2026
+      </span>
+
+      <h1>
+        Build Your Dream
+        <br>
+        Gundam Collection
+      </h1>
+
+      <p>
+        VKBStudio chuyên mô hình Gundam, Gunpla chính hãng với nhiều dòng SD, HG, MG, PG dành cho người mới chơi đến collector.
+      </p>
+
+      <div class="hero-actions">
+
+        <a href="#products" class="primary-btn">
+          Mua ngay
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <a href="#categories" class="secondary-btn">
+          Xem danh mục
+        </a>
+
+      </div>
+
+      <div class="hero-stats">
+
+        <div>
+          <strong>100+</strong>
+          <span>Mẫu Gunpla</span>
+        </div>
+
+        <div>
+          <strong data-category-count>4</strong>
+          <span>Dòng sản phẩm</span>
+        </div>
+
+        <div>
+          <strong>2026</strong>
+          <span>Collection</span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="home-hero-image">
+
+      <div class="image-card">
+        <img src="../images/hero-banner.jpg" alt="Gunpla Banner">
+      </div>
+
+      <div class="floating-card card-1">
+        <i class="fa-solid fa-box-open"></i>
+        <span>Hàng chính hãng</span>
+      </div>
+
+      <div class="floating-card card-2">
+        <i class="fa-solid fa-truck-fast"></i>
+        <span>Giao hàng nhanh</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= CATEGORIES ================= -->
+  <section class="categories home-categories" id="categories">
+
+    <div class="section-heading">
+      <span>Categories</span>
+      <h2>Danh mục nổi bật</h2>
+      <p>Chọn dòng Gundam phù hợp với sở thích và kinh nghiệm lắp ráp của bạn.</p>
+    </div>
+
+    <div class="category-grid" data-category-grid>
+
+    <a href="../html/category.html?name=SD" class="category-item">
+        SD
+    </a>
+
+    <a href="../html/category.html?name=HG" class="category-item">
+        HG
+    </a>
+
+    <a href="../html/category.html?name=MG" class="category-item">
+        MG
+    </a>
+
+    <a href="../html/category.html?name=PG" class="category-item">
+        PG
+    </a>
+    </div>
+
+  </section>
+
+  <!-- ================= PRODUCTS ================= -->
+  <section class="products home-products" id="products">
+
+    <div class="section-heading">
+      <span>Best Seller</span>
+      <h2>Sản phẩm nổi bật</h2>
+      <p>Những mẫu Gunpla được nhiều người yêu thích tại VKBStudio.</p>
+    </div>
+
+    <div class="product-grid" id="product-grid">
+    </div>
+
+  </section>
+
+  <!-- ================= MID BANNER ================= -->
+  <section class="mid-banner new-mid-banner">
+
+    <div class="mid-content">
+
+      <span class="hero-label">
+        Limited Collection
+      </span>
+
+      <h2>
+        Gundam Collection 2026
+      </h2>
+
+      <p>
+        Khám phá những mẫu Gunpla mới nhất vừa cập bến VKBStudio.
+      </p>
+
+      <a href="#new-products">
+        Xem ngay
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- ================= NEW PRODUCTS ================= -->
+  <section class="products home-products">
+
+    <div class="section-heading">
+      <span>New Arrival</span>
+      <h2>Sản phẩm mới về</h2>
+      <p>Cập nhật những mẫu Gundam mới nhất trong cửa hàng.</p>
+    </div>
+
+    <div id="new-products" class="product-grid">
+    </div>
+
+  </section>
+
+  <!-- ================= NOTIFICATION ================= -->
+  <div class="notification" id="notification">
+    Đã thêm vào giỏ hàng!
+  </div>
+  <!-- ================= FEATURES ================= -->
+  <section class="home-features">
+
+    <div class="feature-card">
+      <i class="fa-solid fa-shield-halved"></i>
+      <h3>Chính hãng</h3>
+      <p>Sản phẩm rõ nguồn gốc, chất lượng đảm bảo.</p>
+    </div>
+
+    <div class="feature-card">
+      <i class="fa-solid fa-box"></i>
+      <h3>Đóng gói kỹ</h3>
+      <p>Bảo vệ hộp mô hình khi vận chuyển.</p>
+    </div>
+
+    <div class="feature-card">
+      <i class="fa-solid fa-tags"></i>
+      <h3>Giá hợp lý</h3>
+      <p>Nhiều lựa chọn phù hợp với ngân sách.</p>
+    </div>
+
+    <div class="feature-card">
+      <i class="fa-solid fa-headset"></i>
+      <h3>Hỗ trợ nhanh</h3>
+      <p>Tư vấn chọn mẫu phù hợp cho bạn.</p>
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="footer">
+
+    <h3>VKBStudio</h3>
+
+    <p>Chuyên mô hình Gundam & Gunpla chính hãng.</p>
+
+    <div class="socials">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">vkbstudio@gmail.com</a>
+    </div>
+
+    <span>© 2026 VKBStudio. All Rights Reserved.</span>
+
+  </footer>
+
+  <script src="../js/categories-menu.js"></script>
+  <script src="../js/script.js"></script>
+
+</body>
+
+</html>

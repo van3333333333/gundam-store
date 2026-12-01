@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Admin Dashboard - VKBStudio</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+
+  <!-- CSS riêng -->
+  <link rel="stylesheet" href="../css/anime-store.css">
+</head>
+
+<body>
+
+  <main class="admin-page dashboard-admin-page">
+
+    <!-- ================= HEADER ================= -->
+    <section class="admin-header">
+
+      <div>
+
+        <span class="admin-badge">
+          VKBStudio Admin Panel
+        </span>
+
+        <h1>
+          Admin Dashboard
+        </h1>
+
+        <p>
+          Theo dõi tổng quan hoạt động kinh doanh, đơn hàng, doanh thu và sản phẩm bán ra.
+        </p>
+
+      </div>
+
+      <div class="admin-menu">
+
+        <a href="../html/users.html">
+          <i class="fa-solid fa-users"></i>
+          Quản lý người dùng
+        </a>
+
+        <a href="../html/homepage.html">
+          <i class="fa-solid fa-house"></i>
+          Trang chủ
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- ================= FILTER ================= -->
+    <section class="filter-section">
+
+      <div class="filter-header">
+
+        <div>
+          <h2>
+            Thống kê theo thời gian
+          </h2>
+
+          <p>
+            Lọc dữ liệu theo ngày, tháng hoặc năm.
+          </p>
+        </div>
+
+        <span class="filter-label">
+          <i class="fa-solid fa-filter"></i>
+          Filter Stats
+        </span>
+
+      </div>
+
+      <div class="filter-box">
+
+        <div class="filter-group">
+          <label for="filterType">
+            Kiểu thống kê
+          </label>
+
+          <select id="filterType" onchange="changeFilterType()">
+            <option value="day">
+              Theo ngày
+            </option>
+
+            <option value="month">
+              Theo tháng
+            </option>
+
+            <option value="year">
+              Theo năm
+            </option>
+          </select>
+        </div>
+
+        <div class="filter-group" id="dateGroup">
+          <label for="filterDate">
+            Ngày
+          </label>
+
+          <input
+            type="date"
+            id="filterDate"
+          >
+        </div>
+
+        <div class="filter-group" id="monthGroup">
+          <label for="filterMonth">
+            Tháng
+          </label>
+
+          <input
+            type="number"
+            id="filterMonth"
+            placeholder="VD: 6"
+            min="1"
+            max="12"
+          >
+        </div>
+
+        <div class="filter-group" id="yearGroup">
+          <label for="filterYear">
+            Năm
+          </label>
+
+          <input
+            type="number"
+            id="filterYear"
+            placeholder="VD: 2026"
+          >
+        </div>
+
+        <button onclick="filterStats()" class="filter-btn">
+          <i class="fa-solid fa-chart-simple"></i>
+          Thống kê
+        </button>
+
+        <button onclick="resetStats()" class="reset-btn">
+          <i class="fa-solid fa-rotate-left"></i>
+          Tất cả
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="dashboard">
+
+      <div class="card">
+
+        <div class="card-icon">
+          <i class="fa-solid fa-box-open"></i>
+        </div>
+
+        <div>
+          <h2>
+            Tổng đơn hàng
+          </h2>
+
+          <h1 id="totalOrders">
+            0
+          </h1>
+        </div>
+
+      </div>
+
+      <div class="card">
+
+        <div class="card-icon">
+          <i class="fa-solid fa-coins"></i>
+        </div>
+
+        <div>
+          <h2>
+            Tổng doanh thu
+          </h2>
+
+          <h1 id="totalRevenue">
+            0₫
+          </h1>
+        </div>
+
+      </div>
+
+      <div class="card">
+
+        <div class="card-icon">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+
+        <div>
+          <h2>
+            Sản phẩm bán ra
+          </h2>
+
+          <h1 id="totalProducts">
+            0
+          </h1>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ================= CHART ================= -->
+    <section class="chart-section">
+
+      <div class="chart-header">
+
+        <div>
+          <h2>
+            Biểu đồ doanh thu
+          </h2>
+
+          <p>
+            Thống kê doanh thu theo thời gian từ dữ liệu đơn hàng.
+          </p>
+        </div>
+
+        <span class="chart-label">
+          <i class="fa-solid fa-chart-line"></i>
+          Revenue Analytics
+        </span>
+
+      </div>
+
+      <div class="chart-box">
+        <canvas id="revenueChart"></canvas>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="../js/admin.js"></script>
+
+</body>
+
+</html>

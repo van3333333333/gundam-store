@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Quản lý sản phẩm - VKBStudio</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+
+  <!-- CSS riêng -->
+  <link rel="stylesheet" href="../css/anime-store.css">
+  
+</head>
+
+<body>
+
+  <main class="admin-page products-admin-page">
+
+    <!-- ================= TOP BAR ================= -->
+    <section class="top-bar">
+
+      <a href="../html/staff.html" class="back-btn">
+        <i class="fa-solid fa-arrow-left"></i>
+        Dashboard
+      </a>
+
+      <div class="top-title">
+        <span>VKBStudio Staff Panel</span>
+
+        <h1>
+          Quản lý sản phẩm
+        </h1>
+
+        <p>
+          Thêm sản phẩm mới, cập nhật thông tin Gundam và quản lý số lượng tồn kho.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- ================= FORM ================= -->
+    <section class="form-section">
+
+      <div class="section-title">
+        <h2>
+          Thêm sản phẩm mới
+        </h2>
+
+        <p>
+          Điền đầy đủ thông tin sản phẩm để hiển thị trên cửa hàng.
+        </p>
+      </div>
+
+      <form id="productForm" class="product-form">
+
+        <div class="form-grid">
+
+          <div class="input-group">
+            <label for="name">
+              Tên Gundam
+            </label>
+
+            <input
+              type="text"
+              id="name"
+              placeholder="Ví dụ: HG Gundam Aerial"
+              required
+            >
+          </div>
+
+          <div class="input-group">
+            <label for="price">
+              Giá sản phẩm
+            </label>
+
+            <input
+              type="number"
+              id="price"
+              placeholder="Ví dụ: 450000"
+              required
+            >
+          </div>
+
+          <div class="input-group">
+            <label for="image">
+              Ảnh sản phẩm
+            </label>
+
+            <input
+              type="file"
+              id="image"
+              accept="image/*"
+              
+            >
+          </div>
+
+          <div class="input-group">
+            <label for="stock">
+              Số lượng trong kho
+            </label>
+
+            <input
+              type="number"
+              id="stock"
+              placeholder="Ví dụ: 20"
+              required
+            >
+          </div>
+
+          <div class="input-group">
+            <label for="category">
+              Danh mục
+            </label>
+
+            <select id="category">
+            </select>
+          </div>
+
+          <div class="input-group full">
+            <label for="description">
+              Mô tả sản phẩm
+            </label>
+
+            <textarea
+              id="description"
+              placeholder="Nhập mô tả ngắn về sản phẩm..."
+            ></textarea>
+          </div>
+
+        </div>
+
+        <button type="submit" class="submit-btn">
+          <i class="fa-solid fa-plus"></i>
+          Thêm sản phẩm
+        </button>
+
+      </form>
+
+    </section>
+
+    <!-- ================= PRODUCT LIST ================= -->
+    <section class="table-section">
+
+      <div class="table-header">
+
+        <div>
+          <h2>
+            Danh sách sản phẩm
+          </h2>
+
+          <p>
+            Tìm kiếm, kiểm tra thông tin và xóa sản phẩm khi cần.
+          </p>
+        </div>
+
+        <div class="search-box">
+
+          <input
+            type="text"
+            id="searchProduct"
+            placeholder="Tìm tên Gundam..."
+          >
+
+          <button onclick="searchProduct()">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            Tìm kiếm
+          </button>
+
+        </div>
+
+      </div>
+
+      <div class="table-wrapper">
+
+        <table>
+
+          <thead>
+
+            <tr>
+              <th>Ảnh</th>
+              <th>Tên</th>
+              <th>Giá</th>
+              <th>Danh mục</th>
+              <th>Kho</th>
+              <th>Xóa</th>
+            </tr>
+
+          </thead>
+
+          <tbody id="productTable">
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="../js/staff.js"></script>
+
+</body>
+
+</html>

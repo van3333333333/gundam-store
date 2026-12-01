@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Đăng ký - VKBStudio</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+
+  <!-- CSS riêng -->
+  <link rel="stylesheet" href="../css/anime-store.css">
+  
+</head>
+
+<body>
+
+  <main class="auth-page">
+
+    <section class="auth-container">
+
+      <div class="auth-left">
+
+        <a href="../html/homepage.html" class="logo">
+          VKBStudio
+        </a>
+
+        <h1>
+          Tạo tài khoản mới
+        </h1>
+
+        <p>
+          Đăng ký tài khoản để mua Gundam, theo dõi đơn hàng và lưu giỏ hàng của bạn tại VKBStudio.
+        </p>
+
+        <div class="auth-features">
+
+          <div>
+            <i class="fa-solid fa-box"></i>
+            <span>Theo dõi đơn hàng dễ dàng</span>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>Lưu giỏ hàng tiện lợi</span>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Tài khoản bảo mật</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="auth-card">
+
+        <span class="auth-badge">
+          Register Account
+        </span>
+
+        <h2>
+          Đăng ký tài khoản
+        </h2>
+
+        <p class="auth-subtitle">
+          Điền thông tin bên dưới để bắt đầu.
+        </p>
+
+        <form id="register-form">
+
+          <div class="input-group">
+
+            <label for="username">
+              Tên đăng nhập
+            </label>
+
+            <div class="input-box">
+              <i class="fa-solid fa-user"></i>
+
+              <input
+                type="text"
+                id="username"
+                placeholder="Nhập tên đăng nhập"
+                required
+              >
+            </div>
+
+          </div>
+
+          <div class="input-group">
+
+            <label for="email">
+              Email
+            </label>
+
+            <div class="input-box">
+              <i class="fa-solid fa-envelope"></i>
+
+              <input
+                type="email"
+                id="email"
+                placeholder="Nhập email"
+                required
+              >
+            </div>
+
+          </div>
+
+          <div class="input-group">
+
+            <label for="password">
+              Mật khẩu
+            </label>
+
+            <div class="input-box">
+              <i class="fa-solid fa-lock"></i>
+
+              <input
+                type="password"
+                id="password"
+                placeholder="Nhập mật khẩu"
+                required
+              >
+            </div>
+
+          </div>
+
+          <button type="submit" class="auth-btn">
+            <i class="fa-solid fa-user-plus"></i>
+            Đăng ký
+          </button>
+
+        </form>
+
+        <p id="message"></p>
+
+        <p class="auth-switch">
+          Đã có tài khoản?
+          <a href="../html/login.html">
+            Đăng nhập ngay
+          </a>
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="../js/register.js"></script>
+
+</body>
+
+</html>

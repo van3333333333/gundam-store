@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Đăng nhập - VKBStudio</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+
+  <!-- CSS riêng -->
+  <link rel="stylesheet" href="../css/anime-store.css">
+  
+</head>
+
+<body>
+
+  <main class="auth-page">
+
+    <section class="auth-container">
+
+      <!-- LEFT CONTENT -->
+      <div class="auth-left">
+
+        <a href="../html/homepage.html" class="logo">
+          VKBStudio
+        </a>
+
+        <h1>
+          Welcome Back
+        </h1>
+
+        <p>
+          Đăng nhập để tiếp tục mua sắm, quản lý giỏ hàng và theo dõi đơn hàng Gunpla của bạn tại VKBStudio.
+        </p>
+
+        <div class="auth-features">
+
+          <div>
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>Lưu giỏ hàng của bạn</span>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-box-open"></i>
+            <span>Theo dõi đơn hàng nhanh chóng</span>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Đăng nhập bảo mật</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- LOGIN CARD -->
+      <div class="auth-card">
+
+        <span class="auth-badge">
+          Login Account
+        </span>
+
+        <h2>
+          Đăng nhập
+        </h2>
+
+        <p class="auth-subtitle">
+          Nhập email và mật khẩu để tiếp tục.
+        </p>
+
+        <form id="login-form">
+
+          <div class="input-group">
+
+            <label for="email">
+              Email
+            </label>
+
+            <div class="input-box">
+              <i class="fa-solid fa-envelope"></i>
+
+              <input
+                type="email"
+                id="email"
+                placeholder="Nhập email"
+                required
+              >
+            </div>
+
+          </div>
+
+          <div class="input-group">
+
+            <label for="password">
+              Mật khẩu
+            </label>
+
+            <div class="input-box">
+              <i class="fa-solid fa-lock"></i>
+
+              <input
+                type="password"
+                id="password"
+                placeholder="Nhập mật khẩu"
+                required
+              >
+            </div>
+
+          </div>
+
+          <div class="options">
+
+            <label>
+              <input type="checkbox">
+              Ghi nhớ tôi
+            </label>
+
+            <a href="../html/forgot-password.html">
+              Quên mật khẩu?
+            </a>
+
+          </div>
+
+          <button type="submit" class="auth-btn">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            Đăng nhập
+          </button>
+
+        </form>
+
+        <p class="auth-switch">
+          Chưa có tài khoản?
+          <a href="../html/register.html">
+            Đăng ký ngay
+          </a>
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <div class="notification" id="notification">
+    Đăng nhập thành công!
+  </div>
+
+  <script src="../js/login.js"></script>
+
+</body>
+
+</html>

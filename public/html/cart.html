@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Giỏ hàng - VKBStudio</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/anime-store.css">
+  
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+
+    <a href="../html/homepage.html" class="logo">
+      VKBStudio
+    </a>
+
+    <nav class="navbar">
+
+      <a href="../html/homepage.html">
+        Trang chủ
+      </a>
+
+      <div class="nav-dropdown">
+
+        <button class="dropdown-btn">
+          Sản phẩm
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+        <div class="dropdown-menu" data-category-menu>
+          <a href="../html/category.html?name=all">Tất cả</a>
+          <a href="../html/category.html?name=SD">SD</a>
+          <a href="../html/category.html?name=HG">HG</a>
+          <a href="../html/category.html?name=MG">MG</a>
+          <a href="../html/category.html?name=PG">PG</a>
+        </div>
+
+      </div>
+
+      <a href="../html/homepage.html#footer">
+        Liên hệ
+      </a>
+
+    </nav>
+
+    <div class="header-right">
+
+      <a href="../html/homepage.html" class="login-link">
+        <i class="fa-solid fa-house"></i>
+        Về trang chủ
+      </a>
+
+      <a href="../html/my-orders.html" class="login-link">
+        <i class="fa-solid fa-box"></i>
+        Đơn hàng
+      </a>
+
+    </div>
+
+  </header>
+
+  <!-- ================= CART PAGE ================= -->
+  <main class="cart-page">
+
+    <section class="cart-hero">
+
+      <h1>
+        Giỏ hàng của bạn
+      </h1>
+
+      <p>
+        Kiểm tra lại các mẫu Gunpla trước khi tiến hành thanh toán.
+      </p>
+
+    </section>
+
+    <section class="cart-section">
+
+      <div class="cart-layout">
+
+        <!-- CART ITEMS -->
+        <div class="cart-left">
+
+          <div class="cart-title">
+            <h2>
+              Sản phẩm trong giỏ
+            </h2>
+
+            <a href="../html/homepage.html#products">
+              <i class="fa-solid fa-arrow-left"></i>
+              Tiếp tục mua sắm
+            </a>
+          </div>
+
+          <div id="cart-container" class="cart-container">
+
+          </div>
+
+        </div>
+
+        <!-- CART SUMMARY -->
+        <aside class="cart-summary">
+
+          <h2>
+            Tóm tắt đơn hàng
+          </h2>
+
+          <div class="summary-row">
+            <span>Tạm tính</span>
+            <span id="subtotal">0₫</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Phí vận chuyển</span>
+            <span>Miễn phí</span>
+          </div>
+
+          <div class="summary-line"></div>
+
+          <h2 id="total">
+            Tổng tiền: 0₫
+          </h2>
+
+          <a href="../html/checkout.html" class="checkout-btn">
+            Thanh toán
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+        </aside>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="footer">
+
+    <h3>
+      VKBStudio
+    </h3>
+
+    <p>
+      Chuyên mô hình Gundam & Gunpla chính hãng.
+    </p>
+
+    <div class="socials">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">vkbstudio@gmail.com</a>
+    </div>
+
+    <span>
+      © 2026 VKBStudio. All Rights Reserved.
+    </span>
+
+  </footer>
+
+  <script src="../js/categories-menu.js"></script>
+  <script src="../js/cart.js"></script>
+
+</body>
+
+</html>

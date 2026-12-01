@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Qu&#7843;n l&#253; &#273;&#417;n h&#224;ng - VKBStudio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+
+  <link rel="stylesheet" href="../css/anime-store.css">
+</head>
+
+<body>
+
+  <main class="orders-admin-page">
+
+    <section class="top-bar">
+
+      <a href="../html/staff.html" class="back-btn">
+        <i class="fa-solid fa-arrow-left"></i>
+        Dashboard
+      </a>
+
+      <div class="top-title">
+        <span>VKBStudio Staff Panel</span>
+
+        <h1>
+          Qu&#7843;n l&#253; &#273;&#417;n h&#224;ng
+        </h1>
+
+        <p>
+          Theo d&#245;i &#273;&#417;n h&#224;ng, t&#236;m ki&#7871;m kh&#225;ch h&#224;ng v&#224; c&#7853;p nh&#7853;t tr&#7841;ng th&#225;i x&#7917; l&#253;.
+        </p>
+      </div>
+
+    </section>
+
+    <section class="search-section">
+
+      <div>
+        <h2>
+          T&#236;m ki&#7871;m &#273;&#417;n h&#224;ng
+        </h2>
+
+        <p>
+          Nh&#7853;p t&#234;n kh&#225;ch h&#224;ng, s&#7889; &#273;i&#7879;n tho&#7841;i, m&#227; &#273;&#417;n ho&#7863;c tr&#7841;ng th&#225;i &#273;&#7875; t&#236;m nhanh h&#417;n.
+        </p>
+      </div>
+
+      <div class="search-box">
+
+        <input
+          type="text"
+          id="searchOrder"
+          placeholder="T&#234;n kh&#225;ch, S&#272;T, m&#227; &#273;&#417;n..."
+        >
+
+        <button onclick="searchOrder()">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          T&#236;m ki&#7871;m
+        </button>
+
+      </div>
+
+    </section>
+
+    <section class="orders-section">
+
+      <div class="section-header">
+
+        <div>
+          <h2>
+            Danh s&#225;ch &#273;&#417;n h&#224;ng
+          </h2>
+
+          <p>
+            Ki&#7875;m tra th&#244;ng tin, xem chi ti&#7871;t v&#224; ch&#7881;nh s&#7917;a tr&#7841;ng th&#225;i &#273;&#417;n h&#224;ng t&#7841;i &#273;&#226;y.
+          </p>
+        </div>
+
+      </div>
+
+      <div id="orders-container" class="orders-container">
+      </div>
+
+    </section>
+
+  </main>
+
+  <div id="detailModal" class="modal-overlay">
+
+    <div class="modal-box order-detail-modal">
+
+      <div class="modal-header">
+        <div>
+          <span>Order Detail</span>
+
+          <h2>
+            Chi ti&#7871;t &#273;&#417;n h&#224;ng
+          </h2>
+        </div>
+
+        <button class="close-modal" onclick="closeDetailModal()">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div id="orderDetailBody">
+      </div>
+
+    </div>
+
+  </div>
+
+  <div id="editModal" class="modal-overlay">
+
+    <div class="modal-box order-edit-modal">
+
+      <div class="modal-header">
+        <div>
+          <span>Update Order</span>
+
+          <h2>
+            Ch&#7881;nh s&#7917;a &#273;&#417;n h&#224;ng
+          </h2>
+        </div>
+
+        <button class="close-modal" onclick="closeEditForm()">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="modal-form">
+
+        <div class="input-group">
+          <label for="editName">
+            T&#234;n kh&#225;ch h&#224;ng
+          </label>
+
+          <input
+            id="editName"
+            placeholder="T&#234;n kh&#225;ch h&#224;ng"
+          >
+        </div>
+
+        <div class="input-group">
+          <label for="editPhone">
+            S&#7889; &#273;i&#7879;n tho&#7841;i
+          </label>
+
+          <input
+            id="editPhone"
+            placeholder="S&#7889; &#273;i&#7879;n tho&#7841;i"
+          >
+        </div>
+
+        <div class="input-group full">
+          <label for="editAddress">
+            &#272;&#7883;a ch&#7881;
+          </label>
+
+          <input
+            id="editAddress"
+            placeholder="&#272;&#7883;a ch&#7881; giao h&#224;ng"
+          >
+        </div>
+
+        <div class="input-group">
+          <label for="editPayment">
+            Thanh to&#225;n
+          </label>
+
+          <input
+            id="editPayment"
+            placeholder="Ph&#432;&#417;ng th&#7913;c thanh to&#225;n"
+          >
+        </div>
+
+        <div class="input-group">
+          <label for="editStatus">
+            Tr&#7841;ng th&#225;i
+          </label>
+
+          <select id="editStatus">
+            <option value="&#272;ang x&#7917; l&#253;">&#272;ang x&#7917; l&#253;</option>
+            <option value="&#272;ang giao">&#272;ang giao</option>
+            <option value="Ho&#224;n th&#224;nh">Ho&#224;n th&#224;nh</option>
+            <option value="&#272;&#227; h&#7911;y">&#272;&#227; h&#7911;y</option>
+          </select>
+        </div>
+
+      </div>
+
+      <button class="save-btn" onclick="saveOrder()">
+        <i class="fa-solid fa-floppy-disk"></i>
+        L&#432;u thay &#273;&#7893;i
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="../js/orders.js"></script>
+
+</body>
+
+</html>
